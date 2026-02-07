@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Enhancer - Transform Your Ideas Into Professional Prompts</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">✨ Prompt Enhancer</h1>
+            <p class="tagline">Transform messy ideas into professional AI prompts</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            
+
+            <!-- Niche Toggles -->
+            <div class="toggles">
+                <button class="toggle-btn active" data-mode="business">💼 Business</button>
+                <button class="toggle-btn" data-mode="creative">🎨 Creative</button>
+                <button class="toggle-btn" data-mode="technical">⚙️ Technical</button>
+            </div>
+
+            <!-- Split Screen -->
+            <div class="split-screen">
+                <!-- Left Side - Input -->
+                <div class="input-section">
+                    <div class="section-header">
+                        <h3>📝 Your Input</h3>
+                        <span class="char-count">0 characters</span>
+                    </div>
+                    <textarea 
+                        id="userInput" 
+                        placeholder="Paste your lazy or messy instruction here...&#10;&#10;Example: 'write a blog about health'"
+                        class="input-textarea"
+                    ></textarea>
+                    
+                    <!-- Smart Suggestions -->
+                    <div class="smart-suggestions" id="smartSuggestions">
+                        <div class="suggestion-item">💡 Add a specific audience?</div>
+                        <div class="suggestion-item">💡 Specify the tone?</div>
+                        <div class="suggestion-item">💡 Define the output format?</div>
+                    </div>
+                </div>
+
+                <!-- Right Side - Output -->
+                <div class="output-section">
+                    <div class="section-header">
+                        <h3>⚡ Enhanced Prompt</h3>
+                        <div class="output-actions">
+                            <button class="action-btn" id="copyBtn">📋 Copy</button>
+                            <button class="action-btn" id="emailBtn">📧 Email</button>
+                        </div>
+                    </div>
+                    <textarea 
+                        id="enhancedOutput" 
+                        placeholder="Your enhanced prompt will appear here...&#10;&#10;Click the 'Enhance' button to transform your input!"
+                        class="output-textarea"
+                        readonly
+                    ></textarea>
+                    
+                    <!-- Compare Button -->
+                    <button class="compare-btn" id="compareBtn">🔍 See Before vs After</button>
+                </div>
+            </div>
+
+            
+
+            <!-- Enhance Button -->
+            <div class="enhance-section">
+                <button class="enhance-btn" id="enhanceBtn">
+                    <span class="sparkle">✨</span>
+                    <span class="text">Enhance My Prompt</span>
+                    <span class="sparkle">✨</span>
+                </button>
+            </div>
+
+            <!-- Before/After Comparison (Hidden by default) -->
+            <div class="comparison-modal" id="comparisonModal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>🎯 Before vs After Comparison</h3>
+                        <button class="close-btn" id="closeComparison">✕</button>
+                    </div>
+                    <div class="comparison-content">
+                        <div class="before-section">
+                            <h4>📄 Before (Generic Output)</h4>
+                            <div class="comparison-text" id="beforeText">
+                                AI would give you a generic, one-size-fits-all response...
+                            </div>
+                        </div>
+                        <div class="after-section">
+                            <h4>⚡ After (Professional Output)</h4>
+                            <div class="comparison-text" id="afterText">
+                                AI now gives you a structured, expert-level response tailored to your needs...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Prompt Enhancer • Unlock AI's True Potential</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
